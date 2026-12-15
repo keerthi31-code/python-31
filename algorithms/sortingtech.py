@@ -95,4 +95,8 @@ def sort_quick(arr):
             middle.append(x)
     return sort_quick(left)+middle+sort_quick(right)
 arr=[6,4,3,7,5,2,1]
+arr1=[3,4,5,2,3]
+arr2=[2,5,6,7,8,2]
 print(sort_quick(arr))
+print(sort_quick(arr1))
+print(sort_quick(arr2))
