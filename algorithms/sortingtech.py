@@ -100,3 +100,4 @@ arr2=[2,5,6,7,8,2]
 print(sort_quick(arr))
 print(sort_quick(arr1))
 print(sort_quick(arr2))
+print('keerthi')
